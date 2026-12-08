@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <nav>
+      <nav class="navbar bg-body-tertiary">
+        <div class="container">
+          <div class="w-100 justify-content-between d-flex">
+            <div
+              class="w-25 d-flex gap-3 align-items-center justify-content-center"
+            >
+              <i
+                class="fa-solid fa-utensils rounded-circle bg-warning p-2 fs-5 text-light"
+              ></i>
+
+              <div>
+                <h3 class="fs-4 m-0 fw-bold mt-2">What's For Dinner</h3>
+                <p class="mt-1">Your daily meal inspiration</p>
+              </div>
+            </div>
+            <div
+              class="w-25 d-flex gap-3 align-items-center justify-content-center"
+            >
+              <i class="fa-solid fs-5 text-secondary fa-bookmark"></i>
+              <i class="fa-solid fs-5 text-secondary fa-clock-rotate-left"></i>
+              <i class="fa-solid fs-5 text-secondary fa-gear"></i>
+
+              <div class="w-25">
+                <img
+                  class="w-50 border border-1 border-danger rounded rounded-circle"
+                  src="./img/imgi_1_avatar-4.jpg"
+                  alt="man"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <header id="head" class="head">
+        <div class="container pt-5">
+          <div class="mycard rounded rounded-4 m-4 d-flex flex-wrap bg-body">
+            <div class="mycard-img position-relative object-fit-cover">
+              <img
+                class="w-100 h-100 rounded-start-4"
+                src="./img/img10.jpg"
+                alt="basta"
+              />
+          
+            </div>
+
+            <div class="mycard-content p-4">
+              <div>
+                <div class="spans">
+                  <span class="span-1">Easy</span>
+                  <span class="span-2">Italian</span>
+                </div>
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <h1>Creamy Spaghetti Carbonara</h1>
+                    <p>
+                      A classic Italian pasta dish with eggs, cheese, and
+                      pancetta
+                    </p>
+                  </div>
+                  <div>
+                    <i class="fa-solid fs-5 text-secondary fa-bookmark"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </div>
+                </div>
+                <div class="head-ul">
+                  <ul
+                    class="nav border-bottom border-2 mx-3 pb-4 my-ul nav-underline justify-content-around"
+                    role="tablist"
+                  >
+                    <li class="nav-item">
+                      <a
+                        class="nav-link active"
+                        data-bs-toggle="tab"
+                        data-bs-target="#btn-1"
+                        >Ingredients</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#btn-2"
+                        >Instructions</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#btn-3"
+                        >Nutrition</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a
+                        class="nav-link"
+                        data-bs-toggle="tab"
+                        data-bs-target="#btn-4"
+                        >Chef's Tips</a
+                      >
+                    </li>
+                  </ul>
+
+                  <div class="tab-content mt-5 p-4 rounded rounded-4">
+                    <div
+                      id="btn-1"
+                      class="card-btn-1 rounded rounded-4 tab-pane active"
+                    >
+                      <ul>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">1 </span>500g
+                          ground beef (80/20)
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">2 </span>4
+                          burger buns
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">3 </span>4
+                          slices cheddar cheese
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">4 </span
+                          >Lettuce leaves
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">5 </span>5
+                          Tomato slices
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">6 </span>Red
+                          onion, sliced
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">7 </span
+                          >Pickles
+                        </li>
+                        <li class="mt-3 fs-5 d-flex gap-2">
+                          <span class="span-st-1 rounded-circle">8 </span>Burger
+                          sauce or condiments
+                        </li>
+                      </ul>
+                    </div>
+                    <div id="btn-2" class="card-btn-2 tab-pane">
+                      <ul>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">1</span> Divide ground beef
+                          into 4 equal portions. Form into patties, making a
+                          small
+                        </li>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">2</span>
+                          Season patties generously with salt and pepper on both
+                          sides.
+                        </li>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">3</span>
+                          Heat a grill or skillet over high heat. Cook patties
+                          for 4-5
+                        </li>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">4</span>
+                          Add cheese slices in the last minute of cooking and
+                          cover to melt.
+                        </li>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">5</span>
+                          Toast burger buns lightly on the grill or in a pan.
+                        </li>
+                        <li class="mt-3 d-flex gap-3">
+                          <span class="span-st-2">6 </span>
+                          Assemble burgers with lettuce, tomato, onion, pickles,
+                          and your favorite sauce.
+                        </li>
+                      </ul>
+                    </div>
+                    <div id="btn-3" class="card-btn-3 tab-pane">
+                      <div class="w-100 d-flex">
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Calories</span>
+
+                          <span>650 kcal</span>
+                        </div>
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Protein</span>
+
+                          <span>38g</span>
+                        </div>
+                      </div>
+                      <div class="w-100 d-flex">
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Carbohydrates</span>
+
+                          <span>42g</span>
+                        </div>
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Fat</span>
+
+                          <span>35g</span>
+                        </div>
+                      </div>
+                      <div class="w-100 d-flex">
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Fiber</span>
+
+                          <span>2g</span>
+                        </div>
+                        <div
+                          class="w-50 span-st-3 d-flex justify-content-between"
+                        >
+                          <span>Sodium</span>
+
+                          <span>920mg</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="btn-4" class="card-btn-4 tab-pane">
+                      <div class="span-st-4">
+                        <p class="m-0">
+                          Don't press down on burgers while cooking - keeps them
+                          juicy
+                        </p>
+                      </div>
+                      <div class="span-st-4">
+                        <p class="m-0">
+                          Make indent in center to prevent burger from puffing
+                          up
+                        </p>
+                      </div>
+                      <div class="span-st-4">
+                        <p class="m-0">
+                          Let patties rest for 2-3 minutes before serving
+                        </p>
+                      </div>
+                      <div class="span-st-4">
+                        <p class="m-0">
+                          Toast buns for better texture and flavor
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn-recipe border-top border-2 mt-5 ps-4 pt-5">
+                <button  onclick="change()" >Try Another Recipe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+    </nav>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/all.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

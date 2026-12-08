@@ -1,0 +1,146 @@
+
+.w33{
+  width: 33.33%;
+}
+
+
+
+.head {
+  background-color: #fffbea;
+  height: 100%;
+}
+.head .mycard {
+  width: 100%;
+  height: 750px;
+}
+.head .mycard-img {
+  width: 40%;
+}
+
+.head .mycard-img img {
+  height: 100%;
+  object-fit: cover;
+  background-position: center;
+  background-size: cover;
+}
+.head .mycard-img .img-content{
+bottom: 20px;
+left: 30px;
+
+width: fit-content;
+
+
+}
+.head .mycard-content {
+  width: 60%;
+}
+
+.head .tab-content {
+  width: 100%;
+  height: 400px;
+  overflow-y: auto;
+}
+
+.head .mycard-content .head-ul ul {
+  list-style-type: none;
+}
+
+.head .mycard-content .head-ul ul li a {
+  color: black;
+  font-size: 18px;
+  font-weight: 500;
+}
+.head .mycard-content .head-ul ul li .active {
+  color: #ff6900;
+}
+.head .mycard-content .card-btn-1 {
+  background-color: #fffbea;
+  padding: 20px;
+}
+.head .mycard-content .card-btn-1 .span-st-1 {
+  display: flex;
+  width: 35px;
+
+  height: 35px;
+  color: #fff;
+  background-color: #ff6900;
+  justify-content: center;
+  align-items: center;
+}
+.head .mycard-content .card-btn-2 .span-st-2 {
+  display: flex;
+  width: 60px;
+  border-radius: 20px;
+  font-size: 18px;
+  height: 50px;
+  color: #fff;
+  background-color: #ff6900;
+  justify-content: center;
+  align-items: center;
+}
+.head .mycard-content .card-btn-3 .span-st-3 {
+  background-color: #f9fafb;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.head .mycard-content .card-btn-4 .span-st-4 {
+  padding: 20px;
+  background-color: #fffbeb;
+  border-left: 3px solid #ff6900;
+  border-radius: 15px;
+  margin-top: 15px;
+  font-size: 18px;
+  display: flex;
+
+  align-items: center;
+}
+.head .mycard-content .btn-recipe button {
+  background-color: #ff6900;
+  border-radius: 10px;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+
+  font-size: 18px;
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .head .mycard {
+    height: auto;
+    margin: 1.5rem 0;
+  }
+
+  .head .mycard-img {
+    width: 100%;
+    height: 320px;
+  }
+
+  .head .mycard-img img {
+    border-radius:10px 10px 0 0 !important;
+  }
+
+  .head .mycard-content {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  .head .tab-content {
+    height: 350px;
+  }
+
+  .head .mycard-content .head-ul ul {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .head .mycard-content .head-ul ul li a {
+    font-size: 16px;
+  }
+
+  .navbar .w-25 {
+    width: auto;
+  }
+}
